@@ -32,11 +32,41 @@
   "year": 2026,
   "status": "accepted",
   "arxiv": "2503.06897",
+  "primary_class": "cs.CV",
   "doi": null,
-  "bibtex_key": "zhan2026histfmamba",
-  "verified_on": "2026-10-20",
+  "bibtex_key": "zhan2025multi",
+  "arxiv_bib": {
+    "title": "Multi-granular body modeling with Redundancy-Free Spatiotemporal Fusion for Text-Driven Motion Generation",
+    "authors": [
+      {
+        "given": "Xingzu",
+        "family": "Zhan"
+      },
+      {
+        "given": "Chen",
+        "family": "Xie"
+      },
+      {
+        "given": "Honghang",
+        "family": "Chen"
+      },
+      {
+        "given": "Haoran",
+        "family": "Sun"
+      },
+      {
+        "given": "Xiaochun",
+        "family": "Mai"
+      }
+    ],
+    "year": 2025,
+    "version": "v2"
+  },
+  "verified_on": "2026-12-02",
   "evidence": [
-    "https://arxiv.org/abs/2503.06897"
+    "https://arxiv.org/abs/2503.06897v3",
+    "https://arxiv.org/abs/2503.06897v2",
+    "https://arxiv.org/bibtex/2503.06897"
   ],
   "repository_url": "https://github.com/chorl0229/HiSTFmamba"
 }

@@ -43,8 +43,8 @@
     {
       "path": "CITATION.bib",
       "source": "Added during release preparation",
-      "release_sha256": "51863efe9b5c8392e4a8e515be086ef5bc589184118cb5a85498aba0db673492",
-      "bytes": 408
+      "release_sha256": "a4fca225b61ea96256d25c8e76ae8a8b69e8198de0c7ec122f73bb0216525694",
+      "bytes": 294
     },
     {
       "path": "CITATION.cff",
@@ -73,8 +73,8 @@
     {
       "path": "README.md",
       "source": "Added during release preparation",
-      "release_sha256": "cad0a191b3477fbded03160c2c069c97ce4a7c5c87a28e557cc3b7006fcff1c1",
-      "bytes": 4709
+      "release_sha256": "a556e033e37e294f82bd06b6d21e9d976c0d1acce6f6ae564658b324100edee2",
+      "bytes": 4617
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -441,8 +441,8 @@
     {
       "path": "docs/MAINTENANCE_REFERENCES.md",
       "source": "Added during release preparation",
-      "release_sha256": "a626d15e16ca0bb31198b835fb7280a2c2a96c6a55202c0fbb5a1d55f812f501",
-      "bytes": 2537
+      "release_sha256": "a0c3883bc248f55f6371a87449e7fa3342f2014da9bded11ae8199cb248cd6de",
+      "bytes": 2848
     },
     {
       "path": "docs/MAINTENANCE_VALIDATION.md",
@@ -507,8 +507,8 @@
     {
       "path": "docs/publication.json",
       "source": "Added during release preparation",
-      "release_sha256": "1db43cdf5b65f21531d4d4ce4caf620ce9a7b1f93db740f1e3b1350992a69bad",
-      "bytes": 876
+      "release_sha256": "67a3b71e1a34f8d813d0a1043b929b225be68505d3eced3f0b363c51bdcc8c39",
+      "bytes": 1535
     },
     {
       "path": "pyproject.toml",
@@ -897,8 +897,8 @@
     {
       "path": "tests/test_maintenance.py",
       "source": "Added during release preparation",
-      "release_sha256": "b3f290d5a59bef91ed4d0032ec74f22af44b598ae2d2567ad0a5e3048b00613c",
-      "bytes": 6620
+      "release_sha256": "01c526a8b198ad118005766dcf85868d4b7b89e72ef5068019d682a9a27b5a13",
+      "bytes": 6981
     },
     {
       "path": "third_party/CLIP_LICENSE",
@@ -1359,8 +1359,8 @@
     {
       "path": "tools/sync_publication.py",
       "source": "Added during release preparation",
-      "release_sha256": "10a701b061e827754ceacd7e84da0ba94651be5e5ca62996d878edfbc9c9a056",
-      "bytes": 5106
+      "release_sha256": "595d8ca646a65ad67a97688fc799175616e11972ab1e3f51772847a852a94962",
+      "bytes": 5151
     },
     {
       "path": "weights/README.md",

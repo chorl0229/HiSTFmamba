@@ -72,19 +72,17 @@ CPU checks do not validate CUDA kernels or benchmark scores.
 
 ## Citation
 
-If you use this work, please cite the conference paper.
-[CITATION.cff](CITATION.cff) supports GitHub's citation UI; [CITATION.bib](CITATION.bib)
-provides a downloadable BibTeX entry.
+If you use this work, please cite the arXiv version.
+[CITATION.bib](CITATION.bib) provides the arXiv BibTeX entry.
+[CITATION.cff](CITATION.cff) supplies the conference record for GitHub's citation button.
 
 <!-- BEGIN GENERATED CITATION -->
 ```bibtex
-@inproceedings{zhan2026histfmamba,
-  title = {Linear Multi-granular Body Modeling for Text-Driven Motion Generation},
-  author = {Zhan, Xingzu and Zhang, Genpei and Xie, Chen and Chen, Honghang and Sun, Haoran and Mai, Xiaochun},
-  booktitle = {2026 IEEE International Conference on Multimedia and Expo (ICME)},
-  year = {2026},
-  url = {https://arxiv.org/abs/2503.06897},
-  note = {Accepted at ICME 2026}
+@article{zhan2025multi,
+  title={Multi-granular body modeling with Redundancy-Free Spatiotemporal Fusion for Text-Driven Motion Generation},
+  author={Zhan, Xingzu and Xie, Chen and Chen, Honghang and Sun, Haoran and Mai, Xiaochun},
+  journal={arXiv preprint arXiv:2503.06897},
+  year={2025}
 }
 ```
 <!-- END GENERATED CITATION -->
